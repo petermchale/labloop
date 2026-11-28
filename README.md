@@ -185,6 +185,10 @@ Related work includes Lanusse and Parker’s
 [*Science that Compounds*](https://zenodo.org/records/20181269) and the
 [AAI4Science Developer Summit](https://www.lightconeresearch.org/blog/first-aai4science-developer-summit),
 which explored reusable scientific records linking claims, evidence, code, and decisions.
+Annelies Gamble’s
+[*Philosophical Transactions of the AI Age*](https://x.com/AnneliesGamble/status/2079642380698010005)
+discusses why compounding scientific knowledge requires preserving research
+decisions, failed experiments, and verifiable evidence.
 
 The network could be organized like Mastodon. A lab could run its own LabLoop
 server, much as a community can run its own Mastodon server. Just as a Mastodon
