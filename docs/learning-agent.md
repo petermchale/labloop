@@ -4,6 +4,7 @@ author: "Peter McHale (@peter_t_mchale)"
 source: "https://x.com/peter_t_mchale/status/2116657330754580829"
 published: 2026-10-31
 saved: 2026-11-08
+updated: 2026-11-28
 type: thread
 tags: [x, thread]
 ---
@@ -12,11 +13,12 @@ tags: [x, thread]
 
 **Author:** Peter McHale ([@peter_t_mchale](https://x.com/peter_t_mchale))  
 **Date:** October 31, 2026 at 04:23 PM  
+**Updated:** November 28, 2026<br>
 **Source:** https://x.com/peter_t_mchale/status/2116657330754580829
 
 ---
 
-**1/14**
+**1/16**
 
 A correspondence between learning in token space vs parameter space:
 
@@ -24,19 +26,19 @@ A correspondence between learning in token space vs parameter space:
 
 ---
 
-**2/14**
+**2/16**
 
 Deep learning requires big data because the feedback signal is weak (a scalar carries little information) and the system knows nothing prior to learning.
 
 ---
 
-**3/14**
+**3/16**
 
 Explanation-based learning (EBL) can be achieved with small data because the feedback signal is strong (text can be rich and carry a lot of information), which is due to the fact that the system has a pre-existing model of the world (the LLM).
 
 ---
 
-**4/14**
+**4/16**
 
 Sources:  
 Original EBL (1986): https://link.springer.com/article/10.1007/BF00116250  
@@ -44,33 +46,33 @@ Using LLMs to construct explanations (2025): https://youtu.be/8oQQu5e22Sk?si=E9m
 
 ---
 
-**5/14**
+**5/16**
 
 Sources (cont.):   
 Prompt learning (2025): https://www.youtube.com/watch?v=pP_dSNz_EdQ
 
 ---
 
-**6/14**
+**6/16**
 
 Just like learning in parameter space, learning in token space requires contact with reality (the y_i variable).
 
 ---
 
-**7/14**
+**7/16**
 
 That implies some interface with users that enables the system to determine what worked and what didn't. In this way tacit knowledge locked in the mind of the user flows into structured memory in the AI system.
 
 ---
 
-**8/14**
+**8/16**
 
 Sources (cont.):   
 Github CoPilot Automations https://github.blog/changelog/2026-10-28-copilot-automations-now-learn-from-outcomes-and-self-improve/
 
 ---
 
-**9/14**
+**9/16**
 
 In Russel & Norvig's textbook (4th global ed 2022), their "performance element" equates to my "actor", their  
 "learning element" equates to my "distiller", and   
@@ -82,30 +84,47 @@ their "changes" arrow equates to my "update_actor_with_distilled_lesson".
 
 <a id="problem-generator"></a>
 
-**10/14**
+**10/16**
 
 Additionally, they have a "problem generator" element that is very similar to the "automatic curriculum" of Voyager (https://arxiv.org/abs/2305.16291)
 
 ---
 
-**11/14**
+**11/16**
 
 ... which you might call a "research agenda" in the context of scientific research.
 
 ---
 
-**12/14**
+**12/16**
 
 When the elements of Russell & Norvig's "learning agent" are "neural calls", it becomes an example of Sumit Gulwani's "neurosymbolic script" (19m, https://vod.video.cornell.edu/id/1_1mqdu9e5)  Also see high-level summary at https://www.linkedin.com/posts/sumit-gulwani_neurosymbolicai-agenticai-programsynthesis-share-7514045265604079617-WuQV
 
 ---
 
-**13/14**
+**13/16**
 
 ![Image 1](https://pbs.twimg.com/media/HWnTsrubIAAM5Vh.jpg?name=orig)
 
 ---
 
-**14/14**
+**14/16**
 
 Following Gulwani, comp. biologists who use coding agents to solve novel problems (Mars rover) could distill their analyses into tools (the Tesla) comprising LLM calls where flexibility is still required and classical symbolic code for speed & determinism.
+
+---
+
+**15/16**
+
+Gulwani calls that distillation process "compilation" into a neurosymbolic script: https://arxiv.org/pdf/2610.33876 and contrasts it with distillation into a natural-language skill.
+
+[Original post](https://x.com/peter_t_mchale/status/2123832141423538303) · November 20, 2026
+
+---
+
+**16/16**
+
+Sources (cont):
+[Knowledge-Centric Self-Improvement](https://recursive-knowledge.github.io/knowledge-centric-self-improvement/)
+
+[Original post](https://x.com/peter_t_mchale/status/2126739412939845673) · November 28, 2026
