@@ -181,6 +181,10 @@ Some of these thoughts are not new.
 [Paper2Agent](https://arxiv.org/pdf/2509.06917) serves research papers over MCP to AI agents.
 [Booeshaghi, Luebbert, and Pachter](https://www.biorxiv.org/content/10.64898/2026.01.30.702911v1.full.pdf) went further when they argued that “machine-readable science should
 be generated at the point of publication, not after the fact.” We agree.
+Related work includes Lanusse and Parker’s
+[*Science that Compounds*](https://zenodo.org/records/20181269) and the
+[AAI4Science Developer Summit](https://www.lightconeresearch.org/blog/first-aai4science-developer-summit),
+which explored reusable scientific records linking claims, evidence, code, and decisions.
 
 The network could be organized like Mastodon. A lab could run its own LabLoop
 server, much as a community can run its own Mastodon server. Just as a Mastodon
