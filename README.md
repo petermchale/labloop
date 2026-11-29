@@ -31,7 +31,7 @@ A scientific learning loop: **actor → critic → distiller → actor → …**
 A Python controller runs each role in a fresh Codex CLI session. Reusable code
 persists as experiment artifacts, linked to evidence and hypotheses in a
 compounding knowledge base; LLM weights stay unchanged
-([conceptual background](docs/learning-agent.md)).
+([conceptual background](https://x.com/peter_t_mchale/status/2116657330754580829)).
 
 ![LabLoop architecture: actor, critic, and distiller repeat over N cycles, sharing a knowledge base.](docs/architecture.svg)
 
