@@ -22,6 +22,11 @@
    show class definitions, usage counts, and examples in the evidence viewer;
    let scientists edit definitions through a CLI command that updates the
    Markdown class records; and include relevant definitions in agent prompts.
+   Require a scientist to accept agent-proposed facts and scopes, and record
+   their name on the change so each learned skill has a human owner:
+   “The agent proposes the facts and the scopes; a person accepts, and their name
+   goes on the change so a learned skill has an owner.”
+   [Source video](https://www.youtube.com/watch?v=0uC6u0lJJl4)
 5. **Validate the RDF graph with SHACL.** Define shapes for required properties
    and relationships, such as requiring a lesson to cite a record of type
    observation.
