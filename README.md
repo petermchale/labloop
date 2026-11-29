@@ -189,6 +189,11 @@ Annelies Gamble’s
 [*Philosophical Transactions of the AI Age*](https://x.com/AnneliesGamble/status/2079642380698010005)
 discusses why compounding scientific knowledge requires preserving research
 decisions, failed experiments, and verifiable evidence.
+Emil Eifrem’s
+[*Thinner Agents on a Smarter Substrate*](https://www.youtube.com/watch?v=VGN22pPpb-8)
+describes how shared concepts, data-source mappings, and execution traces let
+agents benefit from one another’s experience within an organization—a principle
+LabLoop proposes extending across labs.
 
 The network could be organized like Mastodon. A lab could run its own LabLoop
 server, much as a community can run its own Mastodon server. Just as a Mastodon
