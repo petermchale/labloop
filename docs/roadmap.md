@@ -13,18 +13,27 @@
 3. **Introduce experiment branches and checkpoint commits.** Build on the
    recorded starting Git state by committing changes during each run. Make
    Git branches correspond to experiments so that success and failures (dead ends) can be tracked.
-4. **Validate the RDF graph with SHACL.** Define shapes for required properties
+4. **Let scientists inspect and curate ontology definitions.**
+   [Tony Seale](https://www.linkedin.com/posts/tonyseale_on-20-november-levent-alp%C3%B6ge-a-mathematician-share-7531822468555034625-hAMr/)
+   argues that people must understand an ontology to steer the system it guides;
+   [Veronika Heimsbakk's “On AI-generated Ontologies”](https://veronahe.substack.com/p/on-ai-generated-ontologies)
+   emphasizes that domain experts must establish what concepts mean, beyond
+   reviewing generated structures. Give scientists that control in LabLoop:
+   show class definitions, usage counts, and examples in the evidence viewer;
+   let scientists edit definitions through a CLI command that updates the
+   Markdown class records; and include relevant definitions in agent prompts.
+5. **Validate the RDF graph with SHACL.** Define shapes for required properties
    and relationships, such as requiring a lesson to cite a record of type
    observation.
-5. **Share a lab vault across project checkouts.** Let agents on laptops or
+6. **Share a lab vault across project checkouts.** Let agents on laptops or
    HPC read and write project records through an authenticated API. Use a
    transactional database for concurrent runs, indexed keyword search, and
    immutable revisions. Graph queries trace lessons through observations to
    evidence. Record filepaths on protected HPC environments.
-6. **Track provenance for auditing.** Use W3C PROV-O to link each processing
+7. **Track provenance for auditing.** Use W3C PROV-O to link each processing
    step to its run, responsible lab member, inputs, and outputs. An auditor could
    see who processed a given file and trace the resulting files to that step. [W3C PROV-O](https://www.w3.org/TR/prov-o/)
-7. **Publish vaults as Linked Data.** The project already owns `labloop.org` which could host a project webpage.
+8. **Publish vaults as Linked Data.** The project already owns `labloop.org` which could host a project webpage.
    Labs could host subdomains, e.g., `lab1.labloop.org` and `lab2.labloop.org`,
    at which they publish stable HTTPS identifiers for
    lessons, observations, and evidence, e.g., `https://lab1.labloop.org/id/<record-id>`.
@@ -32,5 +41,5 @@
    related records. Agents could follow citations to evidence, and labs could
    link findings to records they replicate, challenge, or build upon.
    [Linked Data principles](https://www.w3.org/DesignIssues/LinkedData.html)
-8. **Introduce an automatic curriculum.** See [Voyager's automatic curriculum](https://arxiv.org/html/2305.16291#S2.SS1) and
+9. **Introduce an automatic curriculum.** See [Voyager's automatic curriculum](https://arxiv.org/html/2305.16291#S2.SS1) and
    [Russell and Norvig's problem generator](learning-agent.md#problem-generator)
