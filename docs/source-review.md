@@ -1,7 +1,7 @@
 # Sources informing LabLoop
 
-Reviewed November 8, 2026. The X thread was supplied as
-[`learning-agent.md`](learning-agent.md); videos were reviewed through
+Reviewed November 8, 2026. Sources included
+[McHale’s X thread](https://x.com/peter_t_mchale/status/2116657330754580829); videos were reviewed through
 transcripts, and the linked diagrams were inspected visually. Paper review focused
 on definitions, methods, evaluation, and limitations.
 

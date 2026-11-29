@@ -42,4 +42,4 @@
    link findings to records they replicate, challenge, or build upon.
    [Linked Data principles](https://www.w3.org/DesignIssues/LinkedData.html)
 9. **Introduce an automatic curriculum.** See [Voyager's automatic curriculum](https://arxiv.org/html/2305.16291#S2.SS1) and
-   [Russell and Norvig's problem generator](learning-agent.md#problem-generator)
+   [Russell and Norvig's problem generator](https://x.com/peter_t_mchale/status/2118882687855497265)
