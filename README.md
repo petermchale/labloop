@@ -189,6 +189,9 @@ Annelies Gamble’s
 [*Philosophical Transactions of the AI Age*](https://x.com/AnneliesGamble/status/2079642380698010005)
 discusses why compounding scientific knowledge requires preserving research
 decisions, failed experiments, and verifiable evidence.
+[Gavin Crooks](https://x.com/gavincrooks/status/2091661955421675979)
+suggested interconnected GitHub repositories as a way for agents to rapidly
+build on existing scientific work.
 Emil Eifrem’s
 [*Thinner Agents on a Smarter Substrate*](https://www.youtube.com/watch?v=VGN22pPpb-8)
 describes how shared concepts, data-source mappings, and execution traces let
